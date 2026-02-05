@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corona</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="search d-flex justify-content-center align-items-center">
+            <span class="fs-h4">
+                <i class="fa-solid fa-magnifying-glass" style="color: #ffffff;"></i>
+            </span>
+        </div>
+        <nav class="navbar navbar-expand-lg cust-nav navbar-dark">
+            <div class="container-fluid">
+
+                <button class="navbar-toggler ms-auto" data-bs-toggle="offcanvas" data-bs-target="#navbarOffcanvas">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Desktop menu -->
+                <div class="navbar-collapse d-none d-lg-flex justify-content-center align-items-center">
+                    <ul class="navbar-nav align-items-center ul-cust">
+                        <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">Home</a></li>
+                        <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">About</a></li>
+                        <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">Take
+                                action</a></li>
+                        <li class="nav-item"><a class="nav-link fs-h4 to-upper txt-light ff-noto" href="#">Corona</a>
+                        </li>
+                        <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">news</a></li>
+                        <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">doctors</a>
+                        </li>
+                        <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile offcanvas -->
+                <div class="offcanvas offcanvas-start d-lg-none" id="navbarOffcanvas">
+                    <div class="offcanvas-header">
+                        <h5 class="to-upper">Corona</h5>
+                        <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav">
+                            <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">Home</a>
+                            </li>
+                            <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">About</a>
+                            </li>
+                            <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">Take
+                                    action</a></li>
+                            <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari" href="#">news</a>
+                            </li>
+                            <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari"
+                                    href="#">doctors</a></li>
+                            <li class="nav-item to-upper"><a class="nav-link fs-17 txt-light ff-ari"
+                                    href="#">contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+        <div class="profile d-flex justify-content-center align-items-center">
+            <span class="fs-h4">
+                <i class="fa-solid fa-user" style="color: #ffffff;"></i>
+            </span>
+        </div>
+        <div class="circle top">
+            <a class="nav-link fs-h4 to-upper txt-light ff-noto" href="#">Corona</a>
+            <figure>
+                <img src="./assets/images/corona_icon.png" alt="">
+            </figure>
+        </div>
+    </header>
+    <section class="banner">
+        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-inner ">
+                <div class="carousel-item active">
+                    <img src="./assets/images/banner_corona.jpg" class="d-block w-100 " alt="..." class="cover">
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/images/banner_corona.jpg" class="d-block w-100 " alt="..." class="cover">
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/images/banner_corona.jpg" class="d-block w-100 " alt="..." class="cover">
+                </div>
+            </div>
+
+            <div class="banner-content">
+                <h1 class="fs-h1 bold">Care early <br>Coronavirus</h1>
+
+                <div class="banner-btns">
+                    <a href="#" class="btn bt-custom-banner fs-17 d-flex justify-content-center align-items-center">Read
+                        More</a>
+                    <a href="#"
+                        class="btn bt-custom-banner2 fs-17 d-flex justify-content-center align-items-center">About
+                        As</a>
+                </div>
+            </div>
+            <button class="carousel-control-prev bt-cust ms-3p" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon ms-5" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next bt-cust me-3p" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon me-5" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <section class="about">
+
+        <div class="container-lg ">
+            <div class="wraper container-custom abt-absolute d-flex top">
+                <div class="wrap">
+                    <h2 class="fs-h2 bold ab-top">
+                        About Corona Virus
+                    </h2>
+                    <div class="divider"> </div>
+                    <p class="fs-17 regular ab-p-custom m-top-bottem-ab-p">English. Many desktop publishing packages and
+                        web page editors now
+                        use
+                        Lorem Ipsum as their default model text, and a search for</p>
+                    <button class="btn ab-btn-custom fs-17 bold">
+                        Read More
+                    </button>
+                </div>
+                <div class="wrap2">
+                    <figure class="position-relative">
+                        <img src="./assets/images/corona_figure.png" alt="">
+                        <img class="fig-abs" src="./assets/images/corona_small.png" alt="">
+
+                    </figure>
+
+                </div>
+            </div>
+
+        </div>
+        <div class="container d-flex m-150 flex-col-768">
+            <div class="col-lg-6 p-top-130">
+                <figure>
+                    <img src="./assets/images/symtoms_image.jpg" alt="">
+                </figure>
+            </div>
+            <div class="col-lg-6 d-flex flex-column justify-content-center align-center-768">
+                <h2 class="fs-h2 bold text-uppercase">
+                    coronavirus<br> what it is?
+                </h2>
+                <p class="fs-17 m-50-45">
+                    when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal
+                    distribution of letters, as opposed to using
+                </p>
+                <button class="btn ab-btn-custom fs-17 bold">
+                    Read More
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="protect">
+        <div class="container-lg d-flex flex-column justify-content-center">
+            <div class="protect-headding">
+                <h2 class="fs-h2 text-uppercase bold text-center">
+                    How to protect yourself
+                </h2>
+                <p class="fs-17 text-center">
+                    when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal
+                    distribution of letters, as opposed to using
+                </p>
+            </div>
+            <div class="protect-carousal">
+                <div class="owl-carousel nav-carousel">
+                    <div class="box d-flex flex-column hover-effect">
+                        <div class="item">
+                            <img src="./assets/images/mask.jpg " class="w-25 m25">
+                            <h5 class="fs-17 bold text-center">
+                                Wear Mask
+                            </h5>
+                            <p class="fs-17 text-center">
+                                Many desktop publishing packages and web page editors now use Lorem Ipsum as their
+                                default
+                                model text, and a search for
+                            </p>
+                        </div>
+                        <button class="btn bt-pr-cus bold bt-h">Read More</button>
+                    </div>
+                    <div class="box d-flex flex-column hover-effect">
+                        <div class="item">
+                            <img src="./assets/images/hand.jpg" class="w-25 m25">
+                            <h5 class="fs-17 bold text-center">
+                                Wash Your Hands
+                            </h5>
+                            <p class="fs-17 text-center">
+                                Many desktop publishing packages and web page editors now use Lorem Ipsum as their
+                                default model text, and a search for
+                            </p>
+                        </div>
+                        <button class="btn bt-pr-cus bold bt-h2 bt-h">Read More</button>
+                    </div>
+                    <div class="box d-flex flex-column hover-effect">
+                        <div class="item">
+                            <img src="./assets/images/home.jpg" class="w-25 m25">
+                            <h5 class="fs-17 bold text-center">
+                                Stay at Home
+                            </h5>
+                            <p class="fs-17 text-center">
+                                Many desktop publishing packages and web page editors now use Lorem Ipsum as their
+                                default model text, and a search for
+                            </p>
+                        </div>
+                        <button class="btn bt-pr-cus bold bt-h">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="cases">
+        <div class="container-lg">
+            <div class="cases-headding">
+                <h2 class="fs-h2 text-uppercase bold text-center">
+                    Coronavirus Cases
+                </h2>
+                <p class="fs-17 text-center w-940">
+                    It is a long established fact that a reader will be distracted by the readable content of a page
+                    when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal
+                    distribution of letters, as opposed to using 'Content here, content here', making it look
+                </p>
+            </div>
+            <div class="full-width text-center">
+                <div class="row align-items-start">
+                    <div class="col">
+                        <figure class="position-relative">
+                            <img src="./assets/images/case1_image.jpg" alt="" class="w-100">
+                            <button class="btn cases-cust-button bold">Read More</button>
+                        </figure>
+                        <h3 class="fs-h3 bold top-50">
+                            Cases 01
+                        </h3>
+                        <p class="fs-17 mw-495">
+                            It is a long established fact that a reader will be distracted by the readable content of a
+                            page when looking at its layout. The point of using Lorem Ipsum is that it has a
+                            more-or-less normal distribution of letters, as opposed to using 'Content here, content
+                            here', making it look
+                        </p>
+                        <img src="./assets/images/case_image.png" alt="" class="case-img">
+                    </div>
+                    <div class="col">
+                        <figure class="position-relative">
+                            <img src="./assets/images/im2.png" alt="" class="w-100">
+                            <button class="btn cases-cust-button bold">Read More</button>
+                        </figure>
+                        <h3 class="fs-h3 bold top-50">
+                            Cases 02
+                        </h3>
+                        <p class="fs-17 mw-495">
+                            It is a long established fact that a reader will be distracted by the readable content of a
+                            page when looking at its layout. The point of using Lorem Ipsum is that it has a
+                            more-or-less normal distribution of letters, as opposed to using 'Content here, content
+                            here', making it look
+                        </p>
+                        <img src="./assets/images/case_image.png" alt="" class="case-img">
+
+                    </div>
+                    <div class="col">
+                        <figure class="position-relative">
+                            <img src="./assets/images/case3_image.jpg" alt="" class="w-100">
+                            <button class="btn cases-cust-button bold">Read More</button>
+                        </figure>
+                        <h3 class="fs-h3 bold top-50">
+                            Cases 03
+                        </h3>
+                        <p class="fs-17 mw-495">
+                            It is a long established fact that a reader will be distracted by the readable content of a
+                            page when looking at its layout. The point of using Lorem Ipsum is that it has a
+                            more-or-less normal distribution of letters, as opposed to using 'Content here, content
+                            here', making it look
+                        </p>
+                        <img src="./assets/images/case_image.png" alt="" class="case-img">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="doctors">
+        <div class="container">
+            <div class="cases-headding">
+                <h2 class="fs-h2 text-uppercase bold text-center">
+                    what doctors say ..
+                </h2>
+            </div>
+            <div class="cards d-flex cus-doct gap-4 justify-content-center position-relative">
+                <img src="./assets/images/background_corona.jpg" alt="corona" class="ab-corona-bg-doctor">
+                <div class="card d-flex flex-column justify-content-center position-relative">
+                    <img src="./assets/images/second_doctor.png" class="doc-img">
+                    <h5 class="fs-17 bold text-center pt-80 pb-4">
+                        Dr.GOLAP DEN
+                    </h5>
+                    <p class="fs-17 text-center ">
+                        It is a long established fact that a reader will be distracted by the readable content of a page
+                        when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal
+                        distribution of letters, as opposed to using 'Content here, content here', making it look
+                    </p>
+                    <figure class="align-self-center py-5">
+                        <img src="./assets/images/doctor_font.png" alt="">
+                    </figure>
+                </div>
+                <div class="card position-relative">
+                    <img src="./assets/images/first_doctor.png " class="doc-img">
+                    <h5 class="fs-17 bold text-center pt-80 pb-4">
+                        Dr.GOLAP DEN
+                    </h5>
+                    <p class="fs-17 text-center">
+                        It is a long established fact that a reader will be distracted by the readable content of a page
+                        when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal
+                        distribution of letters, as opposed to using 'Content here, content here', making it look
+                    </p>
+                    <figure class="align-self-center py-5">
+                        <img src="./assets/images/doctor_font.png" alt="">
+                    </figure>
+                </div>
+            </div>
+
+        </div>
+        
+    </section>
+    <section class="suscribe z-3">
+        <img src="./assets/images/background_corona.jpg" alt="corona" class="ab-corona-bg">
+        <div class="cases-headding">
+            <h2 class="fs-h2 text-uppercase bold text-center top position-relative">
+                get every update ...
+            </h2>
+        </div>
+        <div class="full-width-cust top position-relative">
+            <form class="cust-suscribe d-flex flex-column">
+                <input type="email" name="email" class="input-cust text-light" placeholder="Your Email">
+                <button type="submit" class="btn sus-cust text-light bold text-uppercase">suscribe now</button>
+            </form>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container d-flex flex-column justify-content-end align-items-end">
+            <div class="foot-custom text-light">
+                <div class="foot-card">
+                    <h3 class="fs-24 mb-4 text-uppercase bold">Resources</h3>
+                    <ul>
+                        <li class="fs-17">What we do</li>
+                        <li class="fs-17">Media</li>
+                        <li class="fs-17">Travel Advice</li>
+                        <li class="fs-17">Protection</li>
+                        <li class="fs-17">Care</li>
+                    </ul>
+                </div>
+                <div class="foot-card">
+                    <h3 class="fs-24 mb-4 text-uppercase bold">about</h3>
+                    <p class="fs-17">
+                        Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model
+                        text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various
+                    </p>
+
+                </div>
+                <div class="foot-card">
+                    <h3 class="fs-24 mb-4 text-uppercase bold">contact us</h3>
+                    <ul>
+                        <li class="fs-17 d-flex mt-2"><img src="./assets/images/map.png" alt="" class="pe-3 cust-img"> Making this the first true</li>
+                        <li class="fs-17 d-flex mt-3"><img src="./assets/images/phone.png" alt="" class="pe-3 cust-img"> Call: +01 1234567890</li>
+                        <li class="fs-17 d-flex mt-3"><img src="./assets/images/message.png" alt="" class="pe-3 cust-img"> Email: demo@email.com</li>
+                    </ul>
+                </div>
+                <div class="foot-card">
+                    <h3 class="fs-24 mb-4 text-uppercase bold">countries</h3>
+                    <figure>
+                        <img src="./assets/images/globe.png" alt="">
+                    </figure>
+                </div>
+            </div>
+            <div class="divider-footer m-auto"></div>
+                <p class="fs-17 text-light m-auto">© 2020 All Rights Reserved. Design by Free Html Templates</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
